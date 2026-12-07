@@ -1,4 +1,4 @@
-/* Темы: dark (по умолчанию), light, black («Мрак»), cozy («Уютный кот», бывшая cat café).
+/* Темы: dark (по умолчанию), light, black («Мрак»), cozy («Уют», бывшая cat café).
    [data-pv=...] нужен для превью-карточек на экране выбора темы. */
 :root,[data-theme=dark],[data-pv=dark]{color-scheme:dark;--bg:#14161f;--fg:#e7e9f3;--a1:#6ea8ff;--a2:#ff7ab8;--card:#1d2030;--bd:#363b57;--mut:#9aa0bd}
 [data-theme=light],[data-pv=light]{color-scheme:light;--bg:#f6f7fb;--fg:#1b1d2a;--a1:#2457ff;--a2:#d6336c;--card:#fff;--bd:#c4c8dc;--mut:#5d6178}
